@@ -49,8 +49,8 @@ That gives 403,248 hours of data at each of the 10 points.
 ## How to rerun it
 
 ```bash
-git clone https://github.com/mahamudhasan09/bay-of-bengal-wave-energy.git
-cd bay-of-bengal-wave-energy
+git clone https://github.com/mahamudhasan09/bay-of-bengal-wave-energy-assessment.git
+cd bay-of-bengal-wave-energy-assessment
 pip install -r requirements.txt
 python bob_wave_energy.py     # downloads the data into data/ (about 45 MB) and writes results/
 python make_figures.py        # makes the figures in figures/
